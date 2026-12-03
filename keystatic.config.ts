@@ -15,7 +15,7 @@ const KEYSTATIC_CLOUD_PROJECT = 'your-team/your-project';
 export default config({
   storage: import.meta.env.DEV ? { kind: 'local' } : { kind: 'cloud' },
   cloud: {
-    project: KEYSTATIC_CLOUD_PROJECT,
+    project: 'florals-by-heather/florals-by-heather',
   },
   ui: {
     brand: { name: 'Links page' },
