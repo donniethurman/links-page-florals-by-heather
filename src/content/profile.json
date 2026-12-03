@@ -1,26 +1,16 @@
 {
-  "name": "Your Name Here",
-  "bio": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque libero perferendis, laudantium saepe id neque praesentium quae dignissimos ex provident aut assumenda ratione nemo dicta ullam, dolores voluptate laborum explicabo.",
+  "name": "Florals By Heather",
+  "bio": "Hi! I'm Heather, a Spokane local, mom, and floral enthusiast who loves bringing a little beauty to life's special moments. From everyday arrangements and special-occasion bouquets to corsages, boutonnieres, and wedding florals, I enjoy creating pieces that feel personal, thoughtful, and full of life. Whether it's a small celebration or one of life's biggest milestones, I'm always happy to help make it a little more beautiful!",
   "links": [
     {
-      "label": "Website",
-      "href": "#",
-      "icon": "/images/icons/website.svg"
-    },
-    {
       "label": "Social",
-      "href": "#",
-      "icon": "/images/icons/social.svg"
-    },
-    {
-      "label": "GitHub",
-      "href": "#",
-      "icon": "/images/icons/github.svg"
+      "href": "#https://www.instagram.com/hoddy228/",
+      "icon": "/images/icons/links/0/icon.svg"
     },
     {
       "label": "Contact",
-      "href": "mailto:you@example.com",
-      "icon": "/images/icons/contact.svg"
+      "href": "mailto:nicholsonheather228@example.com",
+      "icon": "/images/icons/links/1/icon.svg"
     }
   ]
 }
